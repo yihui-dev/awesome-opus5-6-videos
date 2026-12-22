@@ -1,10 +1,10 @@
-[← All chapters](../README.md) · [▶ Watch from 2:43](https://dev.skillry.dev/ai-videos/opus-5-6?reel=163.83&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_science)
+[← All chapters](../README.md) · [▶ Watch the reel](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_science)
 
 # Science · 27 works
 
 Track the one object that remains recognizable as the camera changes scale or the forces change.
 
-Compare changing proportions with stacked columns with [Share Shift Stacked Columns](https://dev.skillry.dev/skills/bs-motion-stacked-column-share-shift?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_science). [Watch the Skillry example at 3:30](https://dev.skillry.dev/ai-videos/opus-5-6?reel=210.0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=demo_science)
+Compare changing proportions with stacked columns with [Share Shift Stacked Columns](https://dev.skillry.dev/skills/bs-motion-stacked-column-share-shift?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_science).
 
 | | | |
 |:--|:--|:--|

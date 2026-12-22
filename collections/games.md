@@ -1,10 +1,10 @@
-[← All chapters](../README.md) · [▶ Watch from 4:10](https://dev.skillry.dev/ai-videos/opus-5-6?reel=250.2&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_games)
+[← All chapters](../README.md) · [▶ Watch the reel](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_games)
 
 # Games · 61 works
 
 Watch for the gap between input and feedback, then look at the trail, score or physical reaction that follows.
 
-Give the opening title a sharp impact before play starts with [Smash Title](https://dev.skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_games). [Watch the Skillry example at 5:30](https://dev.skillry.dev/ai-videos/opus-5-6?reel=330.53&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=demo_games)
+Give the opening title a sharp impact before play starts with [Smash Title](https://dev.skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_games).
 
 | | | |
 |:--|:--|:--|

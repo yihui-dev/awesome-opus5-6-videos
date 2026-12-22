@@ -1,10 +1,10 @@
-[← All chapters](../README.md) · [▶ Watch from 3:33](https://dev.skillry.dev/ai-videos/opus-5-6?reel=213.6&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_products)
+[← All chapters](../README.md) · [▶ Watch the reel](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_products)
 
 # Products · 18 works
 
 Follow one action through a change of state. Look for what stays fixed while the surrounding interface moves.
 
-Show the sequence across five phone screens with [Five Phone Fan](https://dev.skillry.dev/skills/bs-motion-five-phone-coverflow-fan?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_products). [Watch the Skillry example at 4:06](https://dev.skillry.dev/ai-videos/opus-5-6?reel=246.6&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=demo_products)
+Show the sequence across five phone screens with [Five Phone Fan](https://dev.skillry.dev/skills/bs-motion-five-phone-coverflow-fan?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_products).
 
 | | | |
 |:--|:--|:--|

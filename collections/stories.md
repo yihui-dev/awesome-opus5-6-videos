@@ -1,10 +1,10 @@
-[← All chapters](../README.md) · [▶ Watch from 0:09](https://dev.skillry.dev/ai-videos/opus-5-6?reel=9.9&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_stories)
+[← All chapters](../README.md) · [▶ Watch the reel](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_stories)
 
 # Stories · 57 works
 
 Carry a line of movement across a cut. Look at the horse’s feet when the entire style changes.
 
-Give each change of scene a distinct chapter label with [Chapter Label Stack](https://dev.skillry.dev/skills/bs-motion-chapter-label-stack?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_stories). [Watch the Skillry example at 1:33](https://dev.skillry.dev/ai-videos/opus-5-6?reel=93.2&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=demo_stories)
+Give each change of scene a distinct chapter label with [Chapter Label Stack](https://dev.skillry.dev/skills/bs-motion-chapter-label-stack?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_stories).
 
 | | | |
 |:--|:--|:--|

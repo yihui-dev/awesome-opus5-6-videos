@@ -1,10 +1,10 @@
-[← All chapters](../README.md) · [▶ Watch from 5:33](https://dev.skillry.dev/ai-videos/opus-5-6?reel=333.43&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_motion)
+[← All chapters](../README.md) · [▶ Watch the reel](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_motion)
 
 # Motion · 53 works
 
 Look for the point where a mark stops behaving like text. Watch how its new movement sets up the last frame.
 
-Land the final beat on a moving wordmark with [Living Wordmark](https://dev.skillry.dev/skills/bs-motion-cta-hardware-key-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_motion). [Watch the Skillry example at 7:02](https://dev.skillry.dev/ai-videos/opus-5-6?reel=422.97&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=demo_motion)
+Land the final beat on a moving wordmark with [Living Wordmark](https://dev.skillry.dev/skills/bs-motion-cta-hardware-key-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_motion).
 
 | | | |
 |:--|:--|:--|

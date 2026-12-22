@@ -1,14 +1,16 @@
 # Awesome Opus 5.6 Videos
 
-**254 works · 231 creator accounts · 6 chapters · 7:12**
+**254 works · 231 creator accounts · 62 selected for a 3:15 reel**
 
 [▶ Watch the reel](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=hero_reel)　[Browse all videos](https://dev.skillry.dev/ai-videos/opus-5-6?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=hero_gallery)　[**Make your own with Skillry Motion Skills ↗**](https://dev.skillry.dev/motion-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=hero_motion)
 
-[![Watch the 254-work Opus 5.6 reel](covers/opus-5-6.webp)](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=cover_wall)
+[![Watch the Opus 5.6 reel](covers/opus-5-6.webp)](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=cover_wall)
+
+[0:09 Nature](https://dev.skillry.dev/ai-videos/opus-5-6?reel=9.33&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_nature) · [0:35 Cities](https://dev.skillry.dev/ai-videos/opus-5-6?reel=35.73&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_cities) · [1:03 Machines](https://dev.skillry.dev/ai-videos/opus-5-6?reel=63.67&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_machines) · [1:30 Characters](https://dev.skillry.dev/ai-videos/opus-5-6?reel=90.67&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_characters) · [1:59 Games](https://dev.skillry.dev/ai-videos/opus-5-6?reel=119.97&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_games) · [2:29 Motion Design](https://dev.skillry.dev/ai-videos/opus-5-6?reel=149.9&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_motion)
 
 How do you take a galloping horse through centuries of art without breaking its stride? How do you make a mechanical watch explain itself? Click a still to play the video, the title for a remix prompt, or the creator’s name for the original post.
 
-> **Private review** · Playback and Skill links open the Skillry test site. The six Skillry interludes in the reel are editorial examples. The recommended tools and remix prompts are our own.
+> **Private review** · Playback and Skill links open the Skillry test site. The recommended tools and remix prompts are our own.
 
 ## 36 featured works
 
@@ -70,14 +72,14 @@ How do you take a galloping horse through centuries of art without breaking its 
 
 ## Browse by technique
 
-| Chapter | Works | In the reel | Try a Skillry interlude |
-|:--|--:|:--|:--|
-| [Stories](collections/stories.md) | 57 | [▶ 0:09 · Worlds in motion](https://dev.skillry.dev/ai-videos/opus-5-6?reel=9.9&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_stories) | [<img src='skills/bs-motion-chapter-label-stack.webp' width='88' alt=''> Chapter Label Stack](https://dev.skillry.dev/skills/bs-motion-chapter-label-stack?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_stories) |
-| [3D](collections/3d.md) | 38 | [▶ 1:36 · Under the surface](https://dev.skillry.dev/ai-videos/opus-5-6?reel=96.7&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_3d) | [<img src='skills/bs-motion-diagram-branch-reveal.webp' width='88' alt=''> Branch by Branch](https://dev.skillry.dev/skills/bs-motion-diagram-branch-reveal?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_3d) |
-| [Science](collections/science.md) | 27 | [▶ 2:43 · Visible forces](https://dev.skillry.dev/ai-videos/opus-5-6?reel=163.83&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_science) | [<img src='skills/bs-motion-stacked-column-share-shift.webp' width='88' alt=''> Share Shift Stacked Columns](https://dev.skillry.dev/skills/bs-motion-stacked-column-share-shift?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_science) |
-| [Products](collections/products.md) | 18 | [▶ 3:33 · Small gestures](https://dev.skillry.dev/ai-videos/opus-5-6?reel=213.6&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_products) | [<img src='skills/bs-motion-five-phone-coverflow-fan.webp' width='88' alt=''> Five Phone Fan](https://dev.skillry.dev/skills/bs-motion-five-phone-coverflow-fan?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_products) |
-| [Games](collections/games.md) | 61 | [▶ 4:10 · Take the controls](https://dev.skillry.dev/ai-videos/opus-5-6?reel=250.2&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_games) | [<img src='skills/bs-heading-smash-title.webp' width='88' alt=''> Smash Title](https://dev.skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_games) |
-| [Motion](collections/motion.md) | 53 | [▶ 5:33 · Make it move](https://dev.skillry.dev/ai-videos/opus-5-6?reel=333.43&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_motion) | [<img src='skills/bs-motion-cta-hardware-key-pro.webp' width='88' alt=''> Living Wordmark](https://dev.skillry.dev/skills/bs-motion-cta-hardware-key-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_motion) |
+| Category | Works | Suggested Motion Skill |
+|:--|--:|:--|
+| [Stories](collections/stories.md) | 57 | [<img src='skills/bs-motion-chapter-label-stack.webp' width='88' alt=''> Chapter Label Stack](https://dev.skillry.dev/skills/bs-motion-chapter-label-stack?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_stories) |
+| [3D](collections/3d.md) | 38 | [<img src='skills/bs-motion-diagram-branch-reveal.webp' width='88' alt=''> Branch by Branch](https://dev.skillry.dev/skills/bs-motion-diagram-branch-reveal?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_3d) |
+| [Science](collections/science.md) | 27 | [<img src='skills/bs-motion-stacked-column-share-shift.webp' width='88' alt=''> Share Shift Stacked Columns](https://dev.skillry.dev/skills/bs-motion-stacked-column-share-shift?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_science) |
+| [Products](collections/products.md) | 18 | [<img src='skills/bs-motion-five-phone-coverflow-fan.webp' width='88' alt=''> Five Phone Fan](https://dev.skillry.dev/skills/bs-motion-five-phone-coverflow-fan?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_products) |
+| [Games](collections/games.md) | 61 | [<img src='skills/bs-heading-smash-title.webp' width='88' alt=''> Smash Title](https://dev.skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_games) |
+| [Motion](collections/motion.md) | 53 | [<img src='skills/bs-motion-cta-hardware-key-pro.webp' width='88' alt=''> Living Wordmark](https://dev.skillry.dev/skills/bs-motion-cta-hardware-key-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=chapter_skill_motion) |
 
 ## Make a study of your own
 
@@ -89,6 +91,6 @@ How do you take a galloping horse through centuries of art without breaking its 
 
 The original post for each entry credits Opus 5.6. That attribution comes from the post itself. We did not inspect private model logs. Titles are editorial, and the suggested prompts are starting points for new work. Mixed production workflows may include other tools.
 
-Some vertical and square works appear together in the reel. Open a study to watch it by itself. The [machine-readable index](data/videos.json) includes creator, post, excerpt, category, suggested Skill and reel time in seconds.
+The reel features 62 of the 254 works, one per shot. Every work can be watched by itself. The [machine-readable index](data/videos.json) includes creator, post, excerpt, category, suggested Skill and, for featured works, the reel time in seconds.
 
 The original works belong to their creators. Review access does not grant redistribution rights. Please open a private issue with the original post URL for a correction or removal.
