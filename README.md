@@ -4,6 +4,8 @@
 
 [▶ Watch the reel](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=hero_reel)　[Browse all videos](https://dev.skillry.dev/ai-videos/opus-5-6?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=hero_gallery)　[**Make your own with Skillry Motion Skills ↗**](https://dev.skillry.dev/motion-skill?utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=hero_motion)
 
+[![Watch the 254-work Opus 5.6 reel](covers/opus-5-6.webp)](https://dev.skillry.dev/ai-videos/opus-5-6?reel=0&utm_source=github&utm_medium=readme&utm_campaign=awesome_opus56&utm_content=cover_wall)
+
 How do you take a galloping horse through centuries of art without breaking its stride? How do you make a mechanical watch explain itself? Open a still for an animation study, a remix prompt and the creator’s original post.
 
 > **Private review** · Playback and Skill links open the Skillry test site. The six Skillry interludes in the reel are editorial examples. The recommended tools and remix prompts are our own.
