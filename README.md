@@ -93,4 +93,4 @@ The original post for each entry credits Opus 5.6. That attribution comes from t
 
 The reel features 62 of the 254 works, one per shot. Every work can be watched by itself. The [machine-readable index](data/videos.json) includes creator, post, excerpt, category, suggested Skill and, for featured works, the reel time in seconds.
 
-The original works belong to their creators, and this repository grants no rights to reuse them. To correct or remove an entry, open an issue with the original post URL.
+The index, our remix prompts and this README are open source under the [MIT License](LICENSE). The original works, their stills and the quoted posts belong to their creators. The license does not cover them, and this repository grants no rights to reuse them. To correct or remove an entry, open an issue with the original post URL.
